@@ -1,0 +1,21 @@
+{
+  "name": "azure-rest-api-keyvault",
+  "version": "1.0.0",
+  "description": "Node.js REST API deployed to Azure App Service with App Insights, autoscaling, and Key Vault (managed identity) secret retrieval",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "@azure/identity": "^4.4.1",
+    "@azure/keyvault-secrets": "^4.8.0",
+    "applicationinsights": "^2.9.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "morgan": "^1.10.0"
+  }
+}
